@@ -101,11 +101,11 @@ Esta sección contiene información sobre la instalación del paquete de demostr
 ### Desde Distribución de software {#from-software-distribution}
 
 1. Abra [Distribución de software](https://experience.adobe.com/downloads). Necesitará un Adobe ID para iniciar sesión en la distribución de software.
-1. Seleccione **[!UICONTROL Adobe Experience Manager]** disponible en el menú del encabezado.
+1. Select **[!UICONTROL Adobe Experience Manager]** disponible en el menú del encabezado.
 1. En la sección **[!UICONTROL Filtros]**:
    1. Seleccione **[!UICONTROL Forms]** en la lista desplegable **[!UICONTROL Solución]**.
    2. Seleccione la versión y el tipo del paquete. También puede usar la opción **[!UICONTROL Buscar descargas]** para filtrar los resultados.
-1. Seleccione el nombre del paquete **we-gov-forms.pkg.all-&lt;version>.zip**, seleccione **[!UICONTROL Aceptar términos de EULA]** y seleccione **[!UICONTROL Descargar]**.
+1. Select cambió el nombre del paquete a **we-gov-forms.pkg.all-&lt;version>.zip**, seleccionó **[!UICONTROL Aceptar términos de EULA]** y seleccionó **[!UICONTROL Descargar]**.
 1. Abra el [Administrador de paquetes](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=es) y haga clic en **[!UICONTROL Cargar paquete]** para cargar el paquete.
 1. Seleccione el paquete y haga clic en **[!UICONTROL Instalar]**.
 
@@ -154,7 +154,7 @@ Esta sección contiene detalles e instrucciones sobre la configuración posterio
 1. Inicie sesión como administrador para realizar las siguientes tareas.
 1. Desplácese hacia abajo hasta el final de la página para cargar todos los grupos de usuarios.
 1. Busque &quot;**flujo de trabajo**&quot;.
-1. Seleccione el grupo &quot;**workflow-users**&quot; y haga clic en &quot;Propiedades&quot;.
+1. Select el grupo &quot;**workflow-users**&quot; y haga clic en &quot;Propiedades&quot;.
 1. Desplácese hasta la pestaña &quot;Miembros&quot;.
 1. Escriba **wegov** en el campo &quot;Seleccionar usuario o grupo&quot;.
 1. Seleccione &quot;**Usuarios de Forms de We.Gov**&quot; en el menú desplegable.
@@ -254,7 +254,7 @@ Esta sección contiene detalles e instrucciones sobre la configuración en la nu
 
    1. Asegúrese de que accede al servidor utilizando la misma URL de redireccionamiento configurada en el registro de la aplicación MS® Dynamics.
 
-1. Seleccione la configuración &quot;Microsoft® Dynamics OData Cloud Service&quot;.
+1. Select usa la configuración &quot;Microsoft® Dynamics OData Cloud Service&quot;.
 1. Haga clic en &quot;Propiedades&quot;.
 
    ![Propiedades del servicio en la nube de Microsoft OData](assets/properties_odata_cloud_service.jpg)
@@ -315,7 +315,7 @@ Una vez completada la configuración en la nube, es posible que desee probar el 
 
    *https://&lt;aemserver>:&lt;port>/aem/forms.html/content/dam/formsanddocuments-fdm/we-gov*.
 
-1. Seleccione el &quot;We.gov Microsoft® Dynamics CRM FDM&quot; y luego seleccione &quot;Propiedades&quot;.
+1. Select usa el &quot;We.gov Microsoft® Dynamics CRM FDM&quot; y selecciona &quot;Propiedades&quot;.
 
    ![Propiedades del FDM de Dynamics CRM](assets/properties_dynamics_crm.jpg)
 
@@ -447,7 +447,7 @@ Los administradores pueden proporcionar a los usuarios permisos de análisis de 
 
 1. Vaya a *https://&lt;aemserver>:&lt;port>/sites.html/content*.
 1. Seleccione el “Sitio de We.Gov de AEM Forms” para ver las páginas del sitio.
-1. Seleccione una de las páginas del sitio (por ejemplo, Inicio) y elija &quot;Analytics &amp; Recommendations&quot;.
+1. Select una de las páginas del sitio (por ejemplo, Inicio) y elija &quot;Analytics &amp; Recommendations&quot;.
 
    ![Analytics and Recommendations](assets/analytics_recommendations.jpg)
 
@@ -577,7 +577,7 @@ Una vez completada la configuración de IMS, puede proceder a revisar la configu
 
 1. Haga clic en Adobe Experience Manager en la esquina superior izquierda de la pantalla > Herramientas > Cloud Services > Configuración de la conversación automatizada de Forms.
 
-1. Seleccione la carpeta de configuración en la que desea colocar la configuración.
+1. Select muestra la carpeta de configuración en la que desea colocar la configuración.
 
 1. Haga clic en Crear.
 
@@ -607,7 +607,7 @@ Una vez completada la configuración de IMS, podemos proceder a crear la configu
 
 1. Haga clic en Adobe Experience Manager en la esquina superior izquierda de la pantalla > Herramientas > Cloud Services > Configuración de la conversación automatizada de Forms.
 
-1. Seleccione la carpeta de configuración en la que desea colocar la configuración.
+1. Select muestra la carpeta de configuración en la que desea colocar la configuración.
 
 1. Haga clic en Crear.
 
@@ -653,7 +653,7 @@ Una vez establecida la configuración, los usuarios pueden probarla cargando un 
 
    ![Configuración avanzada de la conversión](assets/aftia-conversion-settings-2.jpg)
 
-1. Seleccione Iniciar conversión después de haber configurado todas las opciones que desee utilizar.
+1. Inicie la conversión de Select después de haber configurado todas las opciones que desee utilizar.
 
 1. Cuando comience el proceso de conversión, los usuarios deben ver la siguiente pantalla:
 
