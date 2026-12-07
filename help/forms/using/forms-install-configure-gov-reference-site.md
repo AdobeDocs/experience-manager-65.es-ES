@@ -101,11 +101,11 @@ Esta sección contiene información sobre la instalación del paquete de demostr
 ### Desde Distribución de software {#from-software-distribution}
 
 1. Abra [Distribución de software](https://experience.adobe.com/downloads). Necesitará un Adobe ID para iniciar sesión en la distribución de software.
-1. Seleccione **[!UICONTROL Adobe Experience Manager]** disponible en el menú del encabezado.
+1. Select **[!UICONTROL Adobe Experience Manager]** disponible en el menú del encabezado.
 1. En la sección **[!UICONTROL Filtros]**:
    1. Seleccione **[!UICONTROL Forms]** en la lista desplegable **[!UICONTROL Solución]**.
    2. Seleccione la versión y el tipo del paquete. También puede usar la opción **[!UICONTROL Buscar descargas]** para filtrar los resultados.
-1. Seleccione el nombre del paquete **we-gov-forms.pkg.all-&lt;version>.zip**, seleccione **[!UICONTROL Aceptar términos de EULA]** y seleccione **[!UICONTROL Descargar]**.
+1. Select cambió el nombre del paquete a **we-gov-forms.pkg.all-&lt;version>.zip**, seleccionó **[!UICONTROL Aceptar términos de EULA]** y seleccionó **[!UICONTROL Descargar]**.
 1. Abra el [Administrador de paquetes](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=es) y haga clic en **[!UICONTROL Cargar paquete]** para cargar el paquete.
 1. Seleccione el paquete y haga clic en **[!UICONTROL Instalar]**.
 
@@ -154,7 +154,7 @@ Esta sección contiene detalles e instrucciones sobre la configuración posterio
 1. Inicie sesión como administrador para realizar las siguientes tareas.
 1. Desplácese hacia abajo hasta el final de la página para cargar todos los grupos de usuarios.
 1. Busque &quot;**flujo de trabajo**&quot;.
-1. Seleccione el grupo &quot;**workflow-users**&quot; y haga clic en &quot;Propiedades&quot;.
+1. Select el grupo &quot;**workflow-users**&quot; y haga clic en &quot;Propiedades&quot;.
 1. Desplácese hasta la pestaña &quot;Miembros&quot;.
 1. Escriba **wegov** en el campo &quot;Seleccionar usuario o grupo&quot;.
 1. Seleccione &quot;**Usuarios de Forms de We.Gov**&quot; en el menú desplegable.
@@ -244,7 +244,7 @@ Esta sección contiene detalles e instrucciones sobre la configuración en la nu
 **Referencias:**
 
 1. [Configuración de OData de Microsoft® Dynamics](/help/forms/using/ms-dynamics-odata-configuration.md)
-1. [Configuración de Microsoft® Dynamics para AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-learn/forms/adaptive-forms/using-ms-dynamics-with-aem-forms.html?lang=es)
+1. [Configuración de Microsoft® Dynamics para AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-learn/forms/adaptive-forms/using-ms-dynamics-with-aem-forms.html)
 
 #### Servicio en la nube de OData de MS® Dynamics {#ms-dynamics-odata-cloud-service}
 
@@ -254,7 +254,7 @@ Esta sección contiene detalles e instrucciones sobre la configuración en la nu
 
    1. Asegúrese de que accede al servidor utilizando la misma URL de redireccionamiento configurada en el registro de la aplicación MS® Dynamics.
 
-1. Seleccione la configuración &quot;Microsoft® Dynamics OData Cloud Service&quot;.
+1. Select usa la configuración &quot;Microsoft® Dynamics OData Cloud Service&quot;.
 1. Haga clic en &quot;Propiedades&quot;.
 
    ![Propiedades del servicio en la nube de Microsoft OData](assets/properties_odata_cloud_service.jpg)
@@ -315,7 +315,7 @@ Una vez completada la configuración en la nube, es posible que desee probar el 
 
    *https://&lt;aemserver>:&lt;port>/aem/forms.html/content/dam/formsanddocuments-fdm/we-gov*.
 
-1. Seleccione el &quot;We.gov Microsoft® Dynamics CRM FDM&quot; y luego seleccione &quot;Propiedades&quot;.
+1. Select usa el &quot;We.gov Microsoft® Dynamics CRM FDM&quot; y selecciona &quot;Propiedades&quot;.
 
    ![Propiedades del FDM de Dynamics CRM](assets/properties_dynamics_crm.jpg)
 
@@ -447,7 +447,7 @@ Los administradores pueden proporcionar a los usuarios permisos de análisis de 
 
 1. Vaya a *https://&lt;aemserver>:&lt;port>/sites.html/content*.
 1. Seleccione el “Sitio de We.Gov de AEM Forms” para ver las páginas del sitio.
-1. Seleccione una de las páginas del sitio (por ejemplo, Inicio) y elija &quot;Analytics &amp; Recommendations&quot;.
+1. Select una de las páginas del sitio (por ejemplo, Inicio) y elija &quot;Analytics &amp; Recommendations&quot;.
 
    ![Analytics and Recommendations](assets/analytics_recommendations.jpg)
 
@@ -577,7 +577,7 @@ Una vez completada la configuración de IMS, puede proceder a revisar la configu
 
 1. Haga clic en Adobe Experience Manager en la esquina superior izquierda de la pantalla > Herramientas > Cloud Services > Configuración de la conversación automatizada de Forms.
 
-1. Seleccione la carpeta de configuración en la que desea colocar la configuración.
+1. Select muestra la carpeta de configuración en la que desea colocar la configuración.
 
 1. Haga clic en Crear.
 
@@ -597,7 +597,7 @@ Una vez completada la configuración de IMS, puede proceder a revisar la configu
 
 1. Para esta configuración, dejaremos vacíos los valores de las dos casillas de verificación.
 
-   * Para obtener más información sobre estas opciones, consulte [Configuración del servicio en la nube](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/configure-service.html?lang=es#configure-the-cloud-service).
+   * Para obtener más información sobre estas opciones, consulte [Configuración del servicio en la nube](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/configure-service.html#configure-the-cloud-service).
 
 #### Configuración en la nube (producción de AFC de We.Finance) {#configure-cloud-configuration-wefinance}
 
@@ -607,7 +607,7 @@ Una vez completada la configuración de IMS, podemos proceder a crear la configu
 
 1. Haga clic en Adobe Experience Manager en la esquina superior izquierda de la pantalla > Herramientas > Cloud Services > Configuración de la conversación automatizada de Forms.
 
-1. Seleccione la carpeta de configuración en la que desea colocar la configuración.
+1. Select muestra la carpeta de configuración en la que desea colocar la configuración.
 
 1. Haga clic en Crear.
 
@@ -627,7 +627,7 @@ Una vez completada la configuración de IMS, podemos proceder a crear la configu
 
 1. Para esta configuración, dejaremos vacíos los valores de las dos casillas de verificación.
 
-   * Para obtener más información sobre estas opciones, consulte [Configuración del servicio en la nube](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/configure-service.html?lang=es#configure-the-cloud-service).
+   * Para obtener más información sobre estas opciones, consulte [Configuración del servicio en la nube](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/configure-service.html#configure-the-cloud-service).
 
 #### Prueba de la conversión de formularios (Solicitud de We.Gov) {#test-forms-conversion}
 
@@ -653,7 +653,7 @@ Una vez establecida la configuración, los usuarios pueden probarla cargando un 
 
    ![Configuración avanzada de la conversión](assets/aftia-conversion-settings-2.jpg)
 
-1. Seleccione Iniciar conversión después de haber configurado todas las opciones que desee utilizar.
+1. Inicie la conversión de Select después de haber configurado todas las opciones que desee utilizar.
 
 1. Cuando comience el proceso de conversión, los usuarios deben ver la siguiente pantalla:
 
@@ -667,7 +667,7 @@ Una vez establecida la configuración, los usuarios pueden probarla cargando un 
 
 #### Problemas conocidos y notas {#known-issues-notes}
 
-El servicio de conversión de formularios automatizada incluye una serie de [prácticas recomendadas, patrones complejos conocidos](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/styles-and-pattern-considerations-and-best-practices.html?lang=es) y [problemas conocidos](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/known-issues.html?lang=es). Revise estos elementos antes de empezar a utilizar el servicio de conversión de formularios automatizada de AEM Forms.
+El servicio de conversión de formularios automatizada incluye una serie de [prácticas recomendadas, patrones complejos conocidos](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/styles-and-pattern-considerations-and-best-practices.html) y [problemas conocidos](https://experienceleague.adobe.com/docs/aem-forms-automated-conversion-service/using/known-issues.html). Revise estos elementos antes de empezar a utilizar el servicio de conversión de formularios automatizada de AEM Forms.
 
 1. Genere el formulario con la opción Generar formularios adaptables sin enlaces de datos habilitados si desea enlazar el formulario a un FDM después de la conversión.
 
