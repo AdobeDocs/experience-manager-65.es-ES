@@ -595,25 +595,25 @@ Es posible probar rápidamente la puntuación y la insignia usando el sitio [Tut
 
   * **Nombre**: `badgingRules`
   * **Tipo**: `String`
-  * Seleccionar **Multi**
-  * Seleccionar **Agregar**
+  * Select **Multi**
+  * Select **Agregar**
   * Ingresar `/libs/settings/community/badging/rules/forums-badging`
-  * Seleccionar **+**
+  * Select **+**
   * Ingresar `/libs/settings/community/badging/rules/comments-badging`
-  * Seleccionar **Aceptar**
+  * Select **OK**
 
 * Agregue la propiedad scoringRules:
 
   * **Nombre**: `scoringRules`
   * **Tipo**: `String`
-  * Seleccionar **Multi**
-  * Seleccionar **Agregar**
+  * Select **Multi**
+  * Select **Agregar**
   * Ingresar `/libs/settings/community/scoring/rules/forums-scoring`
-  * Seleccionar **+**
+  * Select **+**
   * Ingresar `/libs/settings/community/scoring/rules/comments-scoring`
-  * Seleccionar **Aceptar**
+  * Select **OK**
 
-* Seleccione **Guardar todo**.
+* Select **Guardar todo**.
 
 ![distintivo de puntuación de prueba](assets/test-scoring-badging.png)
 
@@ -643,7 +643,7 @@ Finalmente,
 
   * Cierre la sesión e inicie sesión como otro miembro de la comunidad (por ejemplo: aaron.mcdonald@mailinator.com/password).
 
-* Seleccione el foro.
+* Select en el foro.
 
 Esto debería otorgarle al miembro de la comunidad una insignia de bronce visible con su entrada en el foro debido a que el primer umbral de la regla de insignias en los foros es una puntuación de 1.
 
