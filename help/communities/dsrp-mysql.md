@@ -89,7 +89,7 @@ Cuando se inicia por primera vez MySQL Workbench, a menos que ya se esté utiliz
 
 ### Nueva configuración de conexión {#new-connection-settings}
 
-1. Seleccione el icono `+` a la derecha de `MySQL Connections`.
+1. Select muestra el icono `+` a la derecha de `MySQL Connections`.
 1. En el cuadro de diálogo `Setup New Connection`, escriba los valores apropiados para su plataforma
 
    Para fines de demostración, con la instancia de autor de AEM y MySQL en el mismo servidor:
@@ -101,7 +101,7 @@ Cuando se inicia por primera vez MySQL Workbench, a menos que ya se esté utiliz
    * Contraseña: `no password by default`
    * Esquema predeterminado: `leave blank`
 
-1. Seleccione `Test Connection` para verificar la conexión con el servicio MySQL en ejecución
+1. Select `Test Connection` para comprobar la conexión con el servicio MySQL en ejecución
 
 **Notas**:
 
@@ -126,17 +126,17 @@ La secuencia de comandos SQL se obtiene del repositorio de AEM:
 
    * Por ejemplo, [http://localhost:4502/crx/de](http://localhost:4502/crx/de)
 
-1. Seleccione la carpeta /libs/social/config/datastore/dsrp/schema
+1. Select la carpeta /libs/social/config/datastore/dsrp/schema
 1. Descargar `init-schema.sql`
 
    ![database-schema-crxde](assets/database-schema-crxde.png)
 
 Un método para descargar el esquema es el siguiente:
 
-* Seleccione el nodo `jcr:content` para el archivo sql
+* Select el nodo `jcr:content` para el archivo sql
 * Observe que el valor de la propiedad `jcr:data` es un vínculo de vista
 
-* Seleccione el vínculo de vista para guardar los datos en un archivo local
+* Select utiliza el vínculo de vista para guardar los datos en un archivo local
 
 ### Creación de la base de datos DSRP {#create-the-dsrp-database}
 
@@ -149,7 +149,7 @@ Si el nombre de la base de datos se cambia en el script, asegúrese de cambiarlo
 En MySQL Workbench
 
 * En el menú desplegable Archivo, seleccione la opción **[!UICONTROL Abrir script SQL]**
-* Seleccionar el script `init_schema.sql` descargado
+* Select descargó el script `init_schema.sql`
 
 ![select-sql-script](assets/select-sql-script.png)
 
@@ -182,7 +182,7 @@ Cuando MySQL se ejecuta en un servidor diferente de AEM, el nombre de host del s
   * Por ejemplo, [http://localhost:4502/system/console/configMgr](http://localhost:4502/system/console/configMgr)
 
 * Buscar `Day Commons JDBC Connections Pool`
-* Seleccione el icono `+` para crear una configuración de conexión.
+* Select el icono `+` para crear una configuración de conexión.
 
   ![configure-jdbc-connection](assets/configure-jdbc-connection.png)
 
@@ -205,4 +205,4 @@ Cuando MySQL se ejecuta en un servidor diferente de AEM, el nombre de host del s
 
   * **[!UICONTROL Nombre de origen de datos]**: nombre escrito para la [conexión MySQL](#new-connection-settings), por ejemplo, &#39;comunidades&#39;.
 
-* Seleccionar **[!UICONTROL Guardar]**
+* Select **[!UICONTROL Guardar]**
