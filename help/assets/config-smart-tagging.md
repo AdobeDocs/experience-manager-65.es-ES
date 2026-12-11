@@ -114,13 +114,13 @@ Para utilizar las API del servicio de contenido inteligente, cree una integraci�
 * [!UICONTROL ID. DE ORGANIZACIÓN],
 * y [!UICONTROL SECRETO DE CLIENTE], para [!UICONTROL Configuración del servicio de etiquetado inteligente de Assets] de la configuración en la nube en [!DNL Experience Manager].
 
-1. Acceda a [https://developer.adobe.com](https://developer.adobe.com/) en un explorador. Seleccione la cuenta adecuada y compruebe que la función de organización asociada sea **administrador** del sistema.
+1. Acceda a [https://developer.adobe.com](https://developer.adobe.com/) en un explorador. Select la cuenta adecuada y compruebe que la función de organización asociada sea **administrador** del sistema.
 
 1. Cree un proyecto con el nombre que desee. Haga clic en **[!UICONTROL Añadir API]**.
 
 1. En la página **[!UICONTROL Añadir una API]** , seleccione **[!UICONTROL Experience Cloud]** y **[!UICONTROL Contenido inteligente]**. Haga clic en **[!UICONTROL Siguiente]**.
 
-1. Seleccione **[!UICONTROL OAuth Server-to-Server]**. Haga clic en **[!UICONTROL Siguiente]**.
+1. Servidor a servidor **[!UICONTROL OAuth de Select]**. Haga clic en **[!UICONTROL Siguiente]**.
 Para obtener más información sobre cómo realizar esta configuración, consulte la documentación de Developer Console, según sus necesidades:
 
    * Para obtener información general, consulte *Autenticación de servidor a servidor* en developer.adobe.com.
@@ -128,7 +128,7 @@ Para obtener más información sobre cómo realizar esta configuración, consult
    * Para migrar una credencial JWT existente a una credencial OAuth, consulte *Migración de la credencial de cuenta de servicio (JWT) a la credencial de servidor a servidor OAuth* en developer.adobe.com.
 
 
-1. En la página **[!UICONTROL Seleccionar perfiles de producto]**, seleccione **[!UICONTROL Servicios de contenido inteligente]** y haga clic en la opción **[!UICONTROL Guardar API configurada]**.
+1. En la página de **[!UICONTROL perfiles de producto de Select]**, seleccione **[!UICONTROL Servicios de contenido inteligente]** y haga clic en la opción **[!UICONTROL Guardar API configurada]**.
 
    La página muestra más información sobre la configuración. Mantenga esta página abierta para copiar y agregar estos valores en [!UICONTROL Configuración del servicio de etiquetado inteligente de Assets] de la configuración de la nube en [!DNL Experience Manager] para configurar las etiquetas inteligentes.
 
@@ -156,7 +156,7 @@ Debe crear una configuración de cuenta técnica de IMS siguiendo los pasos a co
    | Ámbito | Se proporcionará a través de la [consola Adobe Developer](https://developer.adobe.com/console/). |
    | ID de organización | Se proporcionará a través de la [consola Adobe Developer](https://developer.adobe.com/console/). |
 
-1. Seleccione la configuración que ha creado y haga clic en **[!UICONTROL Comprobar estado]**.
+1. Select la configuración que creó y haga clic en **[!UICONTROL Comprobar estado]**.
 
 1. Confirme el cuadro de diálogo Comprobar estado y haga clic en Cerrar cuando la configuración esté en buen estado.
 
@@ -166,7 +166,7 @@ Debe crear una configuración de cuenta técnica de IMS siguiendo los pasos a co
 >[!CAUTION]
 >
 >Previously, configurations that were made with JWT Credentials are now subject to deprecation in the Adobe Developer Console. You cannot create new JWT credentials after June 3, 2024. Such configurations can no longer be created or updated, but can be migrated to OAuth configurations.
-> See [Setting up IMS integrations for AEM](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/security/setting-up-ims-integrations-for-aem-as-a-cloud-service)
+> See [Setting up IMS integrations for AEM](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/security/setting-up-ims-integrations-for-aem-as-a-cloud-service)
 >See [Steps to configure OAuth for on-premise users](#config-oauth-onprem)
 > See [Troubleshooting smart tags for OAuth credentials](#config-smart-tagging.md)
 -->
@@ -240,7 +240,7 @@ A public certificate lets you authenticate your profile on Adobe Developer Conso
 
    >[!NOTE]
    >
-   >The URL provided as [!UICONTROL Service URL] is not accessible via browser and generates a 404 error. The configuration works OK with the same value of the [!UICONTROL Service URL] parameter. For the overall service status and maintenance schedule, see [https://status.adobe.com/es-es](https://status.adobe.com/es-es).
+   >The URL provided as [!UICONTROL Service URL] is not accessible via browser and generates a 404 error. The configuration works OK with the same value of the [!UICONTROL Service URL] parameter. For the overall service status and maintenance schedule, see [https://status.adobe.com](https://status.adobe.com).
 
 1. Click **[!UICONTROL Download Public Certificate for OAuth Integration]**, and download the public certificate file `AEM-SmartTags.crt`.
 
@@ -300,7 +300,7 @@ To use Smart Content Service APIs, create an integration in Adobe Developer Cons
 >[!CAUTION]
 >
 >Previously, configurations that were made with JWT Credentials are now subject to deprecation in the Adobe Developer Console. You cannot create new JWT credentials after June 3, 2024. Such configurations can no longer be created or updated, but can be migrated to OAuth configurations.
-> See [Setting up IMS integrations for AEM](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/security/setting-up-ims-integrations-for-aem-as-a-cloud-service)
+> See [Setting up IMS integrations for AEM](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/security/setting-up-ims-integrations-for-aem-as-a-cloud-service)
 >See [Steps to configure OAuth for on-premise users](#config-oauth-onprem)
 > See [Troubleshooting smart tags for OAuth credentials](#config-smart-tagging.md)
 
@@ -466,7 +466,7 @@ Para comprobar si el servicio de contenido inteligente ha recibido formación so
 
 1. En la interfaz [!DNL Experience Manager], vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL Assets]** > **[!UICONTROL Informes]**.
 1. En la página **[!UICONTROL Informes de recursos]**, haga clic en **[!UICONTROL Crear]**.
-1. Seleccione el informe **[!UICONTROL Formación sobre etiquetas inteligentes]** y, a continuación, haga clic en **[!UICONTROL Siguiente]** en la barra de herramientas.
+1. Select el informe **[!UICONTROL Formación sobre etiquetas inteligentes]** y, a continuación, haga clic en **[!UICONTROL Siguiente]** en la barra de herramientas.
 1. Especifique un título y una descripción para el informe. En **[!UICONTROL Programar informe]**, deje seleccionada la opción **[!UICONTROL Ahora]**. Si desea programar el informe para más adelante, seleccione **[!UICONTROL Más adelante]** e indique una fecha y una hora. A continuación, haga clic en **[!UICONTROL Crear]** en la barra de herramientas.
 1. En la página **[!UICONTROL Informes de recursos]**, seleccione el informe que ha generado. Para ver el informe, haz clic en **[!UICONTROL Ver]** en la barra de herramientas.
 1. Revise los detalles del informe.
@@ -491,4 +491,4 @@ Para comprobar si el servicio de contenido inteligente ha recibido formación so
 >
 >* [Información general y cómo entrenar etiquetas inteligentes](enhanced-smart-tags.md)
 >* [Solución de problemas de etiquetas inteligentes para credenciales de OAuth](config-oauth.md)
->* [Tutorial de vídeo sobre etiquetas inteligentes](https://experienceleague.adobe.com/es/docs/experience-manager-learn/assets/metadata/image-smart-tags)
+>* [Tutorial de vídeo sobre etiquetas inteligentes](https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/metadata/image-smart-tags)
