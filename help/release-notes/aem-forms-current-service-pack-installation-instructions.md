@@ -72,7 +72,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. Realice una copia de seguridad del entorno existente
 
-1. Haga una copia de seguridad de su [repositorio de Adobe CRX, esquema de base de datos y GDS (almacenamiento global de documentos)](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Haga una copia de seguridad de su [repositorio de Adobe CRX, esquema de base de datos y GDS (almacenamiento global de documentos)](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 1. Haga una copia de seguridad de &lt;*AEM_forms_root*>/carpeta de implementación.
 
 >[!NOTE]
@@ -237,7 +237,7 @@ El paquete se instala de forma automática.
 
 +++&#x200B;1. Realice una copia de seguridad del entorno existente
 
-1. Haga una copia de seguridad de su [Repositorio de Adobe CRX y Esquema de base de datos](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Haga una copia de seguridad de su [Repositorio de Adobe CRX y Esquema de base de datos](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 
 >[!NOTE]
 >
