@@ -21,22 +21,22 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: bd56f95cfef9cca10d142d375dcfe45e974eb7db
 workflow-type: tm+mt
-source-wordcount: '4809'
-ht-degree: 68%
+source-wordcount: '4787'
+ht-degree: 67%
 ---
 # Revisiones de Adobe Experience Manager 6.5 Forms{#aem-form-hotfix}
 
-Este artículo enumera las correcciones esenciales implementadas para abordar los problemas conocidos, mejorar la estabilidad del sistema y mejorar el rendimiento general de AEM Forms.
+Este artículo enumera las correcciones esenciales implementadas para resolver problemas conocidos, mejorar la estabilidad del sistema y mejorar el rendimiento de AEM Forms.
 
 Este artículo se aplica a AEM 6.5 Forms (no LTS). Para implementaciones de AEM 6.5 LTS, consulte [Revisiones de Adobe Experience Manager Forms 6.5 LTS](https://experienceleague.adobe.com/es/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes).
 
 >[!NOTE]
 >
-> Las revisiones están diseñadas para ser acumulativas e incluyen todas las correcciones anteriores. Al aplicar la revisión más reciente a una versión, no solo se aborda el problema más reciente, sino que también incorpora todas las correcciones de errores y mejoras anteriores.
+> Las revisiones son acumulativas y abarcan todas las correcciones anteriores. Al aplicar la revisión más reciente a una versión, no solo se aborda el problema más reciente, sino que también incorpora todas las correcciones de errores y mejoras anteriores.
 >
-> Como la revisión es acumulativa, al aplicarla mientras se encuentra en un Service Pack anterior, la implementación se actualiza con todas las correcciones publicadas hasta el Service Pack en el que está integrada la revisión, no solo con los problemas enumerados para esa revisión.
+> La revisión es acumulativa. Al aplicarla, se actualiza la implementación con todas las correcciones publicadas hasta el Service Pack en el que está integrada la revisión.
 
 ## Revisiones de AEM Forms {#hotfix-for-aem-forms}
 
@@ -74,7 +74,7 @@ Este artículo se aplica a AEM 6.5 Forms (no LTS). Para implementaciones de AEM 
     <ol>
     <li>Abra la consola OSGi en <code>http://&lt;host&gt;:&lt;port&gt;/lc/system/console/bundles</code>.</li>
     <li>Haga clic en <strong>Instalar/actualizar</strong>.</li>
-    <li>Seleccione las casillas de verificación <strong>Iniciar paquete</strong> y <strong>Actualizar paquetes</strong>.</li>
+    <li>Select usa las casillas de verificación <strong>Iniciar paquete</strong> y <strong>Actualizar paquetes</strong>.</li>
     <li>Haga clic en <strong>Elegir archivo</strong> y, a continuación, cargue el paquete descargado.</li>
     <li>Espere hasta que el registro se establezca y el paquete se muestre como <strong>Activo</strong>.</li>
     </ol>
@@ -388,9 +388,9 @@ Este artículo se aplica a AEM 6.5 Forms (no LTS). Para implementaciones de AEM 
 Realice los siguientes pasos para descargar e instalar la revisión:
 
 1. Descargue la [revisión](#hotfix-for-adaptive-forms) mediante el vínculo de distribución de software.
-1. Extraiga el archivo de revisión para poder obtener un paquete Experience Manager (.zip) y archivos de paquete (.jar).
-1. Cargue e instale el paquete (.zip) mediante el [Administrador de paquetes](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
-1. Abra los paquetes del administrador de configuración `https://server:host/system/console/bundles`, cargue e instale el paquete (.jar). La revisión está instalada.
+1. Para obtener los archivos de paquete (.zip) y paquete (.jar) de Experience Manager, extraiga el archivo de revisión.
+1. Cargue e instale el paquete (.zip) con el [Administrador de paquetes](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
+1. Vaya a los paquetes del administrador de configuración en `https://server:host/system/console/bundles`, y cargue e instale el paquete (.jar). La revisión está instalada.
 
 ## Instalación de un parche JEE {#download-install-jee-patch}
 
