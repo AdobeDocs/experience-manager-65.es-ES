@@ -1,6 +1,6 @@
 ---
-title: Instrucciones de instalación de parches de AEM Forms para AEM Forms
-description: Instrucciones de instalación de AEM Forms Service Pack para el entorno OSGi y JEE
+title: Instrucciones de instalación de parches de AEM Forms
+description: Instrucciones de instalación del Service Pack de AEM Forms para el entorno OSGi y JEE.
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,17 +21,18 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 58%
+source-wordcount: '2291'
+ht-degree: 57%
 ---
-# Instrucciones de instalación de AEM 6.5 Forms Service Pack {#aem-form-patch-installation-instructions}
+# Instrucciones de instalación de parches de AEM Forms {#aem-forms-patch-installation-instructions}
+
 
 ## Información de la versión
 
 | Producto | Adobe Experience Manager 6.5 Forms |
-|---|---|
+| --- | --- |
 | Versión | 6.5.25.0 |
 | Tipo | Versión del Service Pack |
 | Fecha | 10 de junio de 2026 |
@@ -72,7 +73,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. Realice una copia de seguridad del entorno existente
 
-1. Haga una copia de seguridad de su [repositorio de Adobe CRX, esquema de base de datos y GDS (almacenamiento global de documentos)](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Haga una copia de seguridad de su [repositorio de Adobe CRX, esquema de base de datos y GDS (almacenamiento global de documentos)](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 1. Haga una copia de seguridad de &lt;*AEM_forms_root*>/carpeta de implementación.
 
 >[!NOTE]
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. Lea la información de resumen del Service Pack y haga clic en **[!UICONTROL Siguiente]**.
 1. Lea la información del resumen previo a la instalación y haga clic en **[!UICONTROL Instalar]**.
 1. Una vez finalizada la instalación, haga clic en **[!UICONTROL Siguiente]** para aplicar las actualizaciones de correcciones rápidas a los archivos instalados.
-1. **[Solo para Windows]:** Realice uno de los siguientes pasos:
+1. **Solo para Windows:** Realice uno de los siguientes pasos:
 
    * Anule la selección de la opción **Iniciar el administrador de configuración** antes de hacer clic en **[!UICONTROL Listo]**. Ejecute el **administrador de configuración** mediante el archivo **ConfigurationManager.bat** en `[aem-forms root]\configurationManager\bin`.
 
@@ -136,7 +137,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* Actualizar o reemplazar el archivo **ConfigurationManager.bat** le ayuda a evitar actualizar los archivos .lax manualmente.
 
-1. **[Solo para usuarios basados en Unix]:** El sistema activa la casilla de verificación **Iniciar el Administrador de configuración** de forma predeterminada. Haga clic en **[!UICONTROL Listo]** para ejecutar el administrador de configuración al instante o para ejecutar el **administrador de configuración** más tarde, y anule la selección de la opción **Iniciar el administrador de configuración** antes de hacer clic en **[!UICONTROL Listo]**. Puede iniciar el **administrador de configuración** más adelante utilizando el script adecuado en el directorio `[AEM_forms_root]/configurationManager/bin`.
+1. **Solo para usuarios basados en Unix:** El sistema activa la casilla de verificación **Iniciar el Administrador de configuración** de forma predeterminada. Haga clic en **[!UICONTROL Listo]** para ejecutar el administrador de configuración al instante o para ejecutar el **administrador de configuración** más tarde, y anule la selección de la opción **Iniciar el administrador de configuración** antes de hacer clic en **[!UICONTROL Listo]**. Puede iniciar el **administrador de configuración** más adelante utilizando el script adecuado en el directorio `[AEM_forms_root]/configurationManager/bin`.
 
 1. Según el servidor de aplicaciones, elija uno de los siguientes documentos y siga las instrucciones de la sección *Configuración e implementación de AEM Forms*.
 
@@ -237,7 +238,7 @@ El paquete se instala de forma automática.
 
 +++&#x200B;1. Realice una copia de seguridad del entorno existente
 
-1. Haga una copia de seguridad de su [Repositorio de Adobe CRX y Esquema de base de datos](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Haga una copia de seguridad de su [Repositorio de Adobe CRX y Esquema de base de datos](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 
 >[!NOTE]
 >
@@ -303,7 +304,7 @@ Existen dos métodos diferentes que puede utilizar para instalar el Service Pack
 
 +++
 
-## Resolución de problemas
+## Solución de problemas
 
 * Si existe el cuadro de diálogo **en la interfaz de usuario del Administrador de paquetes** durante la instalación del Service Pack, para acceder a la implementación, espere a que se estabilicen los registros de errores. Espere los registros específicos relacionados con la desinstalación del paquete de actualización antes de confirmar que las instalaciones se han realizado correctamente. Por lo general, este problema se produce en el explorador Safari, pero puede producirse de forma intermitente en cualquier explorador.
 

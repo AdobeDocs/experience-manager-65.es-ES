@@ -21,16 +21,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 0ebbe05729efef4b6dab6b77f7176ca7566a352d
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 97%
+source-wordcount: '1144'
+ht-degree: 77%
 ---
 # Estado de la función de la IU táctil {#touch-ui-feature-status}
 
-La [IU clásica de Adobe Experience Manager (AEM) 6.4 y posteriores ha quedado obsoleta](../release-notes/deprecated-removed-features.md). Adobe no está realizando más mejoras en la IU clásica y se recomienda a los usuarios utilizar las potentes nuevas funciones disponibles en la IU táctil.
+La [IU clásica de Adobe Experience Manager (AEM) 6.4 y posteriores ha quedado obsoleta](../release-notes/deprecated-removed-features.md). Adobe no está realizando más mejoras en la IU clásica y se recomienda a los usuarios utilizar las nuevas funciones disponibles en la IU táctil.
 
-A partir de la versión 6.0, AEM introdujo una nueva interfaz de usuario denominada “IU táctil”, alineada con [!DNL Adobe Experience Cloud] y con las directrices generales de la interfaz de usuario de Adobe. Una vez alcanzada la paridad de características, se ha convertido en la interfaz de usuario estándar de AEM, con la interfaz heredada orientada al escritorio y denominada “IU clásica”.
+A partir de la versión 6.0, AEM introdujo una nueva interfaz de usuario denominada &quot;IU táctil&quot; (denominada &quot;IU táctil&quot;) que está alineada con [!DNL Adobe Experience Cloud] y con las directrices generales de la interfaz de usuario de Adobe. Una vez alcanzada la paridad de características, esta interfaz de usuario se ha convertido en la interfaz estándar de AEM con la interfaz heredada orientada al escritorio y denominada &quot;IU clásica&quot;.
 
 Aunque la mayoría de las funciones están presentes en la interfaz de usuario táctil, hay funciones que aún no se han completado y que se añadirán en versiones futuras.
 
@@ -44,7 +44,7 @@ Para ver recomendaciones para clientes que actualizan a AEM 6.5, consulte [Recom
 
 >[!NOTE]
 >
->Esta lista intenta ser completa, pero no es exhaustiva.
+>Esta lista pretende ser completa, pero no exhaustiva.
 
 ## Leyenda {#legend}
 
@@ -52,11 +52,11 @@ Para ver recomendaciones para clientes que actualizan a AEM 6.5, consulte [Recom
 * **Principalmente**: la característica está disponible principalmente en la interfaz de usuario táctil.
 * **Ausente**: la característica no está presente en la IU táctil, la IU clásica debe usarse para realizar esta acción.
 * **Reemplazada**: la característica se reemplazó con una nueva implementación que funciona de manera diferente.
-* **Eliminada**: la característica ya no existe en la interfaz de usuario táctil y no se reemplazará.
+* **Eliminada**: la característica ya no existe en la interfaz de usuario táctil y no se reemplaza.
 
-## Estado de la característica: Administrador de sitios {#feature-status-sites-admin}
+## Estado de la función: Administrador de sitios {#feature-status-sites-admin}
 
-Esta es una lista de funcionalidades que tiene el administrador del sitio de la interfaz de usuario clásica (`/siteadmin`) y el estado de la interfaz de usuario táctil (`/sites.html`).
+Esta lista es un resumen de las capacidades que tiene el administrador del sitio de la interfaz de usuario clásica (`/siteadmin`) y el estado de la interfaz de usuario táctil (`/sites.html`).
 
 | Característica | Estado | Comentario |
 |--- |--- |--- |
@@ -92,9 +92,9 @@ Esta es una lista de funcionalidades que tiene el administrador del sitio de la 
 | Bandeja de entrada de notificaciones (eventos JCR) | Ausente | Utilice la IU clásica. Se reemplazará con una implementación diferente en el futuro. |
 | Referencias | Completar | Visualización de los vínculos de página entrante añadidos a AEM 6.5. Solo se muestran los vínculos directos a la página por motivos de rendimiento. |
 
-## Estado de la característica: Editor de páginas {#feature-status-page-editor}
+## Estado de las funciones: editor de páginas {#feature-status-page-editor}
 
-Esta es una lista de las capacidades que tiene el editor de páginas de IU clásica (`/cf#`) y el estado en la IU táctil (`/editor.html`).
+Esta lista es un resumen de las capacidades que tiene el editor de páginas de IU clásica (`/cf#`) y el estado de la interfaz de usuario táctil (`/editor.html`).
 
 | Característica | Estado | Comentario |
 |--- |--- |--- |
@@ -139,13 +139,13 @@ Esta es una lista de las capacidades que tiene el editor de páginas de IU clás
 | Arrastre el contenido al marcador de posición de componente | Completar |  |
 | Arrastre el contenido directamente al marcador de posición parsys con la creación automática de componentes | Completar |  |
 
-## Estado de las funciones: editores de texto, tablas e imágenes {#feature-status-text-table-and-image-editors}
+## Estado de las funciones: editor de texto, tabla e imagen {#feature-status-text-table-and-image-editors}
 
-Esta es una lista de funcionalidades que tienen la IU clásica del Editor de texto, tablas e imágenes y el estado en la IU táctil.
+Esta lista es un resumen de las funciones que tienen el editor de texto, tablas e imágenes de la IU clásica y el estado en la IU táctil.
 
 | Característica | Estado | Comentario |
-|--- |--- |--- |
-| Editor de texto enriquecido | Completar | Se puede utilizar in situ, en cuadros de diálogo y en pantalla completa. |
+| --- | --- | --- |
+| Editor de texto enriquecido | Completar | Se puede utilizar in situ, en el cuadro de diálogo y en pantalla completa. |
 | Habilitar/deshabilitar complementos RTE | Completar | Se puede hacer con el [Editor de plantillas](/help/sites-authoring/templates.md). |
 | Utilizar RTE para texto sin formato | Completar |  |
 | Complemento RTE: Vínculos y anclajes | Completar |  |
@@ -175,9 +175,9 @@ Esta es una lista de funcionalidades que tienen la IU clásica del Editor de tex
 | Complemento IPE: girar | Completar |  |
 | Complemento IPE: zoom | Completar |  |
 
-## Estado de la característica: Herramientas {#feature-status-tools}
+## Estado de las funciones: herramientas {#feature-status-tools}
 
-Esta es una lista de varias herramientas que tiene la IU clásica y el estado de la IU táctil.
+Esta lista es un resumen de varias herramientas que incluye la IU clásica y el estado de la IU táctil.
 
 | Característica | Estado | Comentario |
 |--- |--- |--- |
