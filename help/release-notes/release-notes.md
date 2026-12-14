@@ -23,9 +23,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
+source-git-commit: 1e0d5f428b3513e3bf5e62d1b03e93d1b9052a5a
 workflow-type: tm+mt
-source-wordcount: '8287'
+source-wordcount: '8308'
 ht-degree: 12%
 ---
 # Notas de la versión del Service Pack de [!DNL Adobe Experience Manager] 6.5 {#aem-service-pack-release-notes}
@@ -71,6 +71,8 @@ Los aspectos destacados del Service Pack 26 son los siguientes:
 > Para los que usan la versión clásica de AEM 6.5, el Service Pack 26 proporciona continuidad, mientras que la asistencia y el mantenimiento continúan a través del flujo de trabajo AEM 6.5 LTS. La asistencia estándar (febrero de 2027) y ampliada (febrero de 2028) cubre el Service Pack 26, que solo recibe correcciones de seguridad.
 >
 >Adobe ofrece recursos para ayudarle con la transición a AEM 6.5 LTS o AEM as a Cloud Service y utilizar las últimas innovaciones de IA para aumentar la productividad y optimizar para nuevas audiencias.
+>
+>Ver también [Preguntas frecuentes acerca de AEM 6.5 LTS](https://experienceleague.adobe.com/es/docs/experience-manager-65-lts/content/release-notes/faq).
 
 <!-- UPDATE FOR EACH NEW RELEASE -->
 

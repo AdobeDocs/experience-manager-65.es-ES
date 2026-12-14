@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: efd3c8e390cdbb5b5cc526906f7a2d756a978c21
+source-git-commit: c4ebc0b7aff095df852f918b1323a66412b19eb1
 workflow-type: tm+mt
-source-wordcount: '1909'
-ht-degree: 92%
+source-wordcount: '1902'
+ht-degree: 89%
 ---
 # Funciones en desuso y eliminadas {#deprecated-and-removed-features}
 
@@ -33,20 +33,20 @@ Search&Promote is end-of-life September 1, 2022 | Assets | If a user does not ha
 |Adobe Search & Promote|The integration with Adobe Search & Promote is deprecated. Adobe does not plan to make further enhancements to the Search & Promote integration. Adobe Search & Promote integration remains fully supported while being deprecated.|||
 -->
 
-Adobe evalúa constantemente las capacidades de los productos para renovar o sustituir las funciones más antiguas con alternativas modernas que mejoren el valor general del cliente, siempre teniendo en cuenta la compatibilidad con versiones anteriores.
+Adobe evalúa las capacidades de los productos para actualizar o reemplazar las funciones antiguas con alternativas modernas para mejorar el valor del cliente, a la vez que considera la compatibilidad con versiones anteriores.
 
 Para comunicar la inminente eliminación o sustitución de las funciones de Adobe Experience Manager (AEM), se aplican las siguientes reglas:
 
 1. Primero se anuncia el desuso. Aunque están en desuso, las funciones siguen estando disponibles, pero no se siguen mejorando.
-1. La eliminación de las funciones en desuso se produce en la siguiente versión principal como pronto. La fecha objetivo real para la eliminación se anunciará más adelante.
+1. La eliminación de las funciones en desuso se produce en la siguiente versión principal como pronto. La fecha objetivo real para la eliminación se anuncia más adelante.
 
 Este proceso proporciona a los clientes un ciclo de lanzamiento para adaptar su implementación a una nueva versión o a la siguiente versión de una capacidad en desuso, antes de eliminarla.
 
 ## Funciones en desuso {#deprecated-features}
 
-Esta sección enumera las funciones que se han marcado como obsoletas con AEM 6.5. Por lo general, las funciones que se planea eliminar en una versión futura se establecen en primer lugar como obsoletas, con una alternativa que las sustituye.
+Esta sección enumera las funciones que se han marcado como obsoletas con AEM 6.5. Las funciones que se planea eliminar en una versión futura se establecen en primer lugar como obsoletas, con una alternativa que las sustituye.
 
-Se recomienda a los clientes que comprueben si utilizan la función o capacidad en su implementación actual, y que planifiquen el cambio de la implementación y usen la alternativa proporcionada.
+Se aconseja a los clientes que comprueben si utilizan la función o capacidad en su implementación actual. Deben hacer planes para cambiar su implementación y utilizar la alternativa proporcionada.
 
 | Área | Característica | Reemplazo | Versión (SP) |
 |---|---|---|---|

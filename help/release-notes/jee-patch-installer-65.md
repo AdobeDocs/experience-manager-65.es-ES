@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 095cb8e03dc9de007ce81380c8688150d4ec94cb
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 90%
+source-wordcount: '594'
+ht-degree: 69%
 ---
 # Programa de instalación de parches de AEM Forms JEE {#aem-forms-jee-patch-installer}
 
@@ -63,7 +63,7 @@ El programa de instalación de parches de AEM 6.5 Forms JEE incluye todos los pr
    Esto inicia un asistente de instalación que le guiará a través de la instalación.
 
 1. En el panel Introducción, haga clic en **[!UICONTROL Siguiente]**.
-1. En la pantalla **Elegir carpeta de instalación**, verifique que la ubicación predeterminada que se muestra es correcta para la instalación existente, o haga clic en **[!UICONTROL Examinar]** para seleccionar la carpeta alternativa en la que los formularios de AEM estén instalados y haga clic en **[!UICONTROL Siguiente]**.
+1. En la pantalla **Elegir carpeta de instalación**, verifique que la ubicación predeterminada mostrada sea correcta para la instalación existente, o haga clic en **[!UICONTROL Examinar]** para seleccionar la carpeta alternativa donde está instalado AEM Forms y haga clic en **[!UICONTROL Siguiente]**.
 1. Lea la información de resumen de parches de corrección rápida y haga clic en **[!UICONTROL Siguiente]**.
 1. Lea la información del resumen previo a la instalación y haga clic en **[!UICONTROL Instalar]**.
 1. Una vez finalizada la instalación, haga clic en **[!UICONTROL Siguiente]** para aplicar las actualizaciones de correcciones rápidas a los archivos instalados.
@@ -80,9 +80,9 @@ El programa de instalación de parches de AEM 6.5 Forms JEE incluye todos los pr
 
 1. **[Solo para usuarios basados en Unix]:**
 
-   * La casilla de verificación **Iniciar el administrador de configuración** está seleccionada de forma predeterminada. Haga clic en **[!UICONTROL Listo]** para ejecutar el administrador de configuración al instante o para ejecutar el **administrador de configuración** más tarde, y anule la selección de la opción **Iniciar el administrador de configuración** antes de hacer clic en **[!UICONTROL Listo]**. Puede iniciar el **administrador de configuración** más adelante utilizando el script adecuado en el directorio `[AEM_forms_root]/configurationManager/bin`.
+   * El sistema activa la casilla de verificación **Iniciar el Administrador de configuración** de forma predeterminada. Haga clic en **[!UICONTROL Listo]** para ejecutar el administrador de configuración al instante o para ejecutar el **administrador de configuración** más tarde, y anule la selección de la opción **Iniciar el administrador de configuración** antes de hacer clic en **[!UICONTROL Listo]**. Puede iniciar el **administrador de configuración** más adelante utilizando el script adecuado en el directorio `[AEM_forms_root]/configurationManager/bin`.
 
-1. Según el servidor de aplicaciones, elija uno de los siguientes documentos y siga las instrucciones de la sección *Configuración e implementación de AEM Forms*.
+1. Según el servidor de aplicaciones, elija uno de los siguientes documentos y siga las instrucciones de la sección *Configuración e implementación de AEM Forms*.
 
    * [Instalar e implementar formularios de AEM para JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_es)
    * [Instalar e implementar formularios AEM para WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_es)
@@ -102,7 +102,7 @@ Si tiene configurada la autenticación SAML y tiene problemas con metadatos de I
 
 >[!NOTE]
 >
-> Se recomienda utilizar el comando &quot;Ctrl + C&quot; para reiniciar el SDK. El reinicio del SDK de AEM mediante métodos alternativos, como detener los procesos de Java, puede generar incoherencias en el entorno de desarrollo de AEM.
+> Se recomienda utilizar el método abreviado de teclado &quot;Ctrl + C&quot; para detener SDK. El reinicio de AEM SDK mediante métodos alternativos, como detener los procesos de Java, provoca incoherencias en el entorno de desarrollo de AEM.
 
 ## Módulos afectados {#impacted-modules}
 
